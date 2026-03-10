@@ -1,0 +1,35 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>MonkeMocap</AssemblyName>
+    <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
+    <TargetFramework>netstandard2.1</TargetFramework>
+  </PropertyGroup>
+  <PropertyGroup>
+    <LangVersion>12.0</LangVersion>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <PropertyGroup>
+    <RootNamespace />
+  </PropertyGroup>
+  <ItemGroup>
+    <None Remove="MonkeMocap.Assets.monkemocapmenu" />
+    <None Remove="MonkeMocap.Assets.originobject" />
+    <EmbeddedResource Include="MonkeMocap.Assets.monkemocapmenu" LogicalName="MonkeMocap.Assets.monkemocapmenu" />
+    <EmbeddedResource Include="MonkeMocap.Assets.originobject" LogicalName="MonkeMocap.Assets.originobject" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="UnityEngine.CoreModule" />
+    <Reference Include="UnityEngine.UI" />
+    <Reference Include="UnityEngine.PhysicsModule" />
+    <Reference Include="Assembly-CSharp" />
+    <Reference Include="PhotonRealtime" />
+    <Reference Include="Utilla" />
+    <Reference Include="Unity.InputSystem" />
+    <Reference Include="0Harmony" />
+    <Reference Include="BepInEx" />
+    <Reference Include="UnityEngine.TextRenderingModule" />
+    <Reference Include="UnityEngine.AssetBundleModule" />
+    <Reference Include="PhotonUnityNetworking" />
+    <Reference Include="Unity.TextMeshPro" />
+  </ItemGroup>
+</Project>
